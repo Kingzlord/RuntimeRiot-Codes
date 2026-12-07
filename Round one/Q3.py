@@ -7,7 +7,7 @@
 # 0 0 1 0
 # 0 0 0 1
 
-'''
+
 t= 500
     for i in range(f):
 for h in range(x):
@@ -16,13 +16,4 @@ for h in range(x):
         else:
             print("Hello",)
             print()
-'''
 
-# x = 4
-# for i in range(x):
-#     for j in range(x):
-#         if i==j:
-#             print("1", end=" ")
-#         else:
-#             print("0", end=" ")
-#     print()

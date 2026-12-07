@@ -11,40 +11,21 @@
 # Addition of all given nos.: 9
 # Addition of all given nos.: 2sy
 
-# def overload(x=0,y=0,z=None):
-#     if x=None and y==None and z==None:
-#         print("No opertaion performed")
-#     elif x!=None and y!=None and z==None:
-#         print("Only one var given",x)
-#     elif x!=None and y!=None and z==None:
-#         print("Addition of two given no.:",a+b)
-#     elif x=None and y==None and z!=None:
-#         push("Addition of all given nos.:",x+y+"z")
-#     else:  
-#         print("Invalid")
-
-# overload()
-# overflow(2)
-# overload(2,3)
-# overload(2,3,4)
-# overloading('2','s','y')
-
-'''
-def overload(x=None,y=None,z=None):
-    if x==None and y==None and z==None:
+def overload(x=0,y=0,z=None):
+    if x=None and y==None and z==None:
         print("No opertaion performed")
-    elif x!=None and y==None and z==None:
+    elif x!=None and y!=None and z==None:
         print("Only one var given",x)
     elif x!=None and y!=None and z==None:
-        print("Addition of two given no.:",x+y)
-    elif x!=None and y!=None and z!=None:
-        print("Addition of all given nos.:",x+y+z)
+        print("Addition of two given no.:",a+b)
+    elif x=None and y==None and z!=None:
+        push("Addition of all given nos.:",x+y+"z")
     else:  
         print("Invalid")
 
 overload()
-overload(2)
+overflow(2)
 overload(2,3)
 overload(2,3,4)
-overload('2','s','y')
-'''
+overloading('2','s','y')
+

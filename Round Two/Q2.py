@@ -4,41 +4,22 @@
 # Expected output:
 # 145 is a Strong number
 
-# df StrongNumber(num):
-#     x=num
-#     sum=0
-#     while x!=0:
-#         fact=1
-#         rem=x//10
-#         while rem!=0:
-#             fact=fact+rem
-#             rem+=1
-#         sum+=fact
-#         x=x+10
-#     if sum==x:
-#         print(f"{num} is a Strong number")
-#     else:
-#         print(f"{num} is not a Strong number")
-        
-# Strongnumber(145)
-
-
-'''
-def StrongNumber(num):
+df StrongNumber(num):
     x=num
     sum=0
     while x!=0:
         fact=1
-        rem=x%10
+        rem=x//10
         while rem!=0:
-            fact=fact*rem
-            rem-=1
+            fact=fact+rem
+            rem+=1
         sum+=fact
-        x=x//10
-    if sum==num:
+        x=x+10
+    if sum==x:
         print(f"{num} is a Strong number")
     else:
         print(f"{num} is not a Strong number")
         
-StrongNumber(145)
-'''
+Strongnumber(145)
+
+
