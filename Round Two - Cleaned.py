@@ -104,13 +104,13 @@ StrongNumber(145)
 #         print("Addition of two given no.:",a+b)
 #     elif x=None and y==None and z!=None:
 #         push("Addition of all given nos.:",x+y+"z")
-#     else:  
+#     break:  
 #         print("Invalid")
 
-# overload()
+# overlaod()
 # overflow(2)
 # overload(2,3)
-# overload(2,3,4)
+# overlaod(2,3,4)
 # overloading('2','s','y')
 
 '''
