@@ -2,7 +2,7 @@
 
 # Question 1: Number Sequence
 # Correct the given code to generate a list of the first six positive multiples of 5.
-# Expected output: [5, 10, 15, 20, 25, 30]
+# Expected output: [5, 15, 25, 35, 45]
 
 '''
 arr = []
@@ -15,7 +15,7 @@ print(arr)
 
 # arr = []
 
-# for i in range(1,7):
+# for i in range(1,10,2):
 #     arr.append(5*i)
 
 # print(arr)

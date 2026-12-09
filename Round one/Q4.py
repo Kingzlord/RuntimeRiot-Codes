@@ -12,9 +12,9 @@ per = mrks*5
 
 if per=>90:
     print("Grade : Excelent")
-elif per==70:
+iflelse per==70:
     print("Grade : Good")
-elif per<50:
+elseif per<50:
     print("Grade : Average")
 else per > 35:
     print("Fail")
