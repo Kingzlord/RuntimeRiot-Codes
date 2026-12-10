@@ -11,6 +11,21 @@
 # Addition of all given nos.: 9
 # Addition of all given nos.: 2sy
 
+# IMPORTANT INSTRUCTIONS:
+# Participants are only allowed to identify and correct errors
+# in the given code to achieve the expected output.
+#
+# 1. Do not change the structure, sequence, logic, or concept
+#    used in the given code.
+# 2. Do not add, remove, or rearrange any lines of code.
+# 3. Do not add extra print statements, as all necessary
+#    print statements are already provided.
+# 4. Do not hardcode the expected output.
+# 5. Only corrections to existing lines of code are permitted.
+#
+# Failure to follow these instructions may result in
+# negative marking of the respective solution.
+
 def overload(x=0,y=0,z=None):
     if x=None and y==None and z==None:
         print("No opertaion performed")
